@@ -29,7 +29,7 @@ A comprehensive Excel-based monthly consumption tracking system for corporate of
 ## 📸 System Screenshots
 
 ### Monthly Consumption Summary Dashboard
-<img width="1277" height="863" alt="Summary" src="./screenshots/Fig1_Executive_summary_dashboard_showing_mo.png" />
+<img width="1277" height="863" alt="Summary" src="https://github.com/user-attachments/assets/68060e52-a0cd-4cbe-ad1f-d39ee8ed0db6" />
 
 *Complete monthly summary dashboard showing all consumption categories, electricity/DG readings from multiple meters, vendor-wise consumption, and automatic calculations for closing stock and order amounts.*
 
@@ -391,6 +391,3 @@ MIT License - Free to use and modify
 **⭐ If this helps your facility management, please star this repository!**
 
 **💬 Questions? Open an issue and I'll help you get started!**
-
-
-<img width="1277" height="863" alt="Fig1_Executive_summary_dashboard_showing_mo" src="https://github.com/user-attachments/assets/68060e52-a0cd-4cbe-ad1f-d39ee8ed0db6" />
